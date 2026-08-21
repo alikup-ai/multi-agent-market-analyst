@@ -1,0 +1,23 @@
+[Unit]
+Description=Trading Signal Bot (Binance Futures)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=botuser
+WorkingDirectory=/opt/trading-bot
+EnvironmentFile=/opt/trading-bot/.env
+Environment=PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers
+ExecStart=/opt/trading-bot/venv/bin/python main.py
+Restart=always
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+
+# Ограничения
+TimeoutStartSec=60
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,49 @@
+# Секреты
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+venv_new/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+logs/
+*.log
+
+# Данные и кэш бота (не коммитим)
+data/trdr_cache.json
+data/ls_history.json
+data/trdr_debug.png
+data/positions.json
+data/used_txids.json
+data/subscribers.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Данные и артефакты боевого сервера
+data/
+logs/
+*.png
+*.exe
+build/
+dist/
+.claude/
+.pytest_cache/
+.ruff_cache/
